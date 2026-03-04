@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n1 = Number(prompt("Número por favor"));
+        let resultado = 1;
+
+        if (n1 < 0){
+            console.log("No existe factorial de numeros negativos");
+        }
+        else {
+            for (let i = 1; i <= n1; i++){
+                resultado *= i;
+            }
+            console.log(resultado);
+        }
+    </script>
+</body>
+</html>

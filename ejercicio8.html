@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n1 = Number(prompt("Número por favor"));
+        let divisores = 0;
+
+        for (let i = 1; i <= n1; i++) {
+            if (num % i === 0) divisores ++;
+        }
+        let mensaje = (divisores === 2) ? "es primo" : "no es primo";
+        console.log(mensaje);
+    </script>
+</body>
+</html>

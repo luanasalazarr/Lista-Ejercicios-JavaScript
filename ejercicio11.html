@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let numeros = [10, 20, 30, 40, 50];
+    let mayor = Math.max(...numeros);
+    let menor = Math.min(...numeros);
+    let media = numeros.reduce((a, b) => a + b, 0) / numeros.length;
+    
+    console.log("Mayor:", mayor);
+    console.log("Menor:", menor);
+    console.log("Media:", media);</script>
+</body>
+</html>
